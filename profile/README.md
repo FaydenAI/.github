@@ -14,15 +14,15 @@ How AI works, from your first line of Python to how a large language model is tr
 
 | Course | After it, you can | |
 |---|---|---|
-| **Python for AI** | Read and run the code of every lesson in the series, and load a pretrained model | [Lessons](https://faydenai.com/learn/python-for-ai) · [Code](https://github.com/FaydenAI/python-for-ai) |
-| Linear Algebra for AI | Read data, embeddings and network layers as vectors and matrices | Coming soon |
-| Calculus and Optimization for AI | Explain how a model learns by following gradients | Coming soon |
-| Probability and Statistics for AI | Reason about uncertainty, and judge whether a measured result is real | Coming soon |
-| Machine Learning | Train, evaluate and choose a model for a table of data | Coming soon |
-| Deep Learning | Build, train and debug a neural network in PyTorch | Coming soon |
-| NLP and Transformers | Follow a sentence through a transformer, and train a tiny one | Coming soon |
-| Large Language Models | Explain how LLMs are trained and why they behave as they do, and run one locally | Coming soon |
-| Computer Vision and Image Generation | Explain how models see and generate images, and fine-tune a classifier | Coming soon |
+| **Python for AI** | Read and run the code of every lesson in the series, and load a pretrained model | [Lessons](https://faydenai.com/learn/python-for-ai)&nbsp;·&nbsp;[Code](https://github.com/FaydenAI/python-for-ai) |
+| Linear Algebra for AI | Read data, embeddings and network layers as vectors and matrices | Coming&nbsp;soon |
+| Calculus and Optimization for AI | Explain how a model learns by following gradients | Coming&nbsp;soon |
+| Probability and Statistics for AI | Reason about uncertainty, and judge whether a measured result is real | Coming&nbsp;soon |
+| Machine Learning | Train, evaluate and choose a model for a table of data | Coming&nbsp;soon |
+| Deep Learning | Build, train and debug a neural network in PyTorch | Coming&nbsp;soon |
+| NLP and Transformers | Follow a sentence through a transformer, and train a tiny one | Coming&nbsp;soon |
+| Large Language Models | Explain how LLMs are trained and why they behave as they do, and run one locally | Coming&nbsp;soon |
+| Computer Vision and Image Generation | Explain how models see and generate images, and fine-tune a classifier | Coming&nbsp;soon |
 
 ### AI Engineering
 
@@ -30,13 +30,13 @@ How to build products with AI, for anyone who can read Python.
 
 | Course | After it, you can | |
 |---|---|---|
-| Building with LLM APIs | Call a model well: prompts, structured output, tools and cost | Coming soon |
-| Embeddings and Vector Search | Build and measure a search system over your own data | Coming soon |
-| RAG | Build a question-answering system that cites its sources, and debug it | Coming soon |
-| Evals | Measure an AI feature and gate every change on the result | Coming soon |
-| AI Agents | Build an agent that uses tools safely, and know when not to build one | Coming soon |
-| Shipping AI: Backend and Deployment | Put an AI feature behind your own API and run it in production | Coming soon |
-| Fine-Tuning and Custom Models | Decide whether to fine-tune, then do it and check that it worked | Coming soon |
+| Building with LLM APIs | Call a model well: prompts, structured output, tools and cost | Coming&nbsp;soon |
+| Embeddings and Vector Search | Build and measure a search system over your own data | Coming&nbsp;soon |
+| RAG | Build a question-answering system that cites its sources, and debug it | Coming&nbsp;soon |
+| Evals | Measure an AI feature and gate every change on the result | Coming&nbsp;soon |
+| AI Agents | Build an agent that uses tools safely, and know when not to build one | Coming&nbsp;soon |
+| Shipping AI: Backend and Deployment | Put an AI feature behind your own API and run it in production | Coming&nbsp;soon |
+| Fine-Tuning and Custom Models | Decide whether to fine-tune, then do it and check that it worked | Coming&nbsp;soon |
 
 ## Our products
 
