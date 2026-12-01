@@ -6,30 +6,37 @@
 
 ## Learn AI with us
 
-AI courses from the people who build AI products. Every lesson is a video, a picture you can play with, the real code and a short quiz. The labs and projects are open source, here.
+16 courses in two paths, from the people who build AI products. Every lesson is a video, a picture you can play with, the real code and a short quiz, and each course's labs and project are open source here. The courses open one at a time, in this order.
 
-### Python for AI, open now
+### AI Foundations
 
-The first course of *AI Foundations*. After it you can read and run the code of every lesson in the series, and load a pretrained model: 15 lessons, 5 labs and a project, from your first notebook to PyTorch and the Hugging Face Hub.
+How AI works, from your first line of Python to how a large language model is trained.
 
-- **Watch the lessons:** [faydenai.com/learn/python-for-ai](https://faydenai.com/learn/python-for-ai)
-- **Do the labs and the project:** [FaydenAI/python-for-ai](https://github.com/FaydenAI/python-for-ai), as notebooks for Jupyter or Colab, with starter code, tests and solutions
+| Course | After it, you can | |
+|---|---|---|
+| **Python for AI** | Read and run the code of every lesson in the series, and load a pretrained model | [Lessons](https://faydenai.com/learn/python-for-ai) · [Code](https://github.com/FaydenAI/python-for-ai) |
+| Linear Algebra for AI | Read data, embeddings and network layers as vectors and matrices | Coming soon |
+| Calculus and Optimization for AI | Explain how a model learns by following gradients | Coming soon |
+| Probability and Statistics for AI | Reason about uncertainty, and judge whether a measured result is real | Coming soon |
+| Machine Learning | Train, evaluate and choose a model for a table of data | Coming soon |
+| Deep Learning | Build, train and debug a neural network in PyTorch | Coming soon |
+| NLP and Transformers | Follow a sentence through a transformer, and train a tiny one | Coming soon |
+| Large Language Models | Explain how LLMs are trained and why they behave as they do, and run one locally | Coming soon |
+| Computer Vision and Image Generation | Explain how models see and generate images, and fine-tune a classifier | Coming soon |
 
-| | What you build |
-|---|---|
-| Lab 1 | Score a chatbot's answers |
-| Lab 2 | A tiny tokenizer |
-| Lab 3 | A thousand digits, no loop |
-| Lab 4 | From a table to a first prediction |
-| Lab 5 | On your own computer |
-| Project | Run a pretrained model, and check its claim |
+### AI Engineering
 
-### Coming next
+How to build products with AI, for anyone who can read Python.
 
-16 courses in two paths. Each one opens when all of it is ready.
-
-- **AI Foundations:** how AI works, from your first line of Python to how a large language model is trained. Linear algebra, calculus, probability, machine learning, deep learning, transformers, LLMs and computer vision.
-- **AI Engineering:** how to build products with AI. LLM APIs, embeddings and vector search, RAG, evals, agents, shipping to production and fine-tuning.
+| Course | After it, you can | |
+|---|---|---|
+| Building with LLM APIs | Call a model well: prompts, structured output, tools and cost | Coming soon |
+| Embeddings and Vector Search | Build and measure a search system over your own data | Coming soon |
+| RAG | Build a question-answering system that cites its sources, and debug it | Coming soon |
+| Evals | Measure an AI feature and gate every change on the result | Coming soon |
+| AI Agents | Build an agent that uses tools safely, and know when not to build one | Coming soon |
+| Shipping AI: Backend and Deployment | Put an AI feature behind your own API and run it in production | Coming soon |
+| Fine-Tuning and Custom Models | Decide whether to fine-tune, then do it and check that it worked | Coming soon |
 
 ## Our products
 
