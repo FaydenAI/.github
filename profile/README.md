@@ -14,11 +14,11 @@ How AI works, from your first line of Python to how a large language model is tr
 
 | Course | After it, you can | |
 |---|---|---|
-| **Python for AI** | Read and run the code of every lesson in the series, and load a pretrained model | [Lessons](https://faydenai.com/learn/python-for-ai)&nbsp;·&nbsp;[Code](https://github.com/FaydenAI/python-for-ai) |
-| Linear Algebra for AI | Read data, embeddings and network layers as vectors and matrices | Coming&nbsp;soon |
-| Calculus and Optimization for AI | Explain how a model learns by following gradients | Coming&nbsp;soon |
-| Probability and Statistics for AI | Reason about uncertainty, and judge whether a measured result is real | Coming&nbsp;soon |
-| Machine Learning | Train, evaluate and choose a model for a table of data | Coming&nbsp;soon |
+| **Python for AI** | Read and run the code of every lesson in the series, and load a pretrained model | [Lessons](https://faydenai.com/learn/python-for-ai)&nbsp;·&nbsp;[Code](https://github.com/FaydenAI/learn-python-for-ai) |
+| **Linear Algebra for AI** | Read data, embeddings and network layers as vectors and matrices | [Lessons](https://faydenai.com/learn/linear-algebra)&nbsp;·&nbsp;[Code](https://github.com/FaydenAI/learn-linear-algebra) |
+| **Calculus and Optimization for AI** | Explain how a model learns by following gradients | [Lessons](https://faydenai.com/learn/calculus-optimization)&nbsp;·&nbsp;[Code](https://github.com/FaydenAI/learn-calculus-optimization) |
+| **Probability and Statistics for AI** | Reason about uncertainty, and judge whether a measured result is real | [Lessons](https://faydenai.com/learn/probability-statistics)&nbsp;·&nbsp;[Code](https://github.com/FaydenAI/learn-probability-statistics) |
+| **Machine Learning** | Train, evaluate and choose a model for a table of data | [Lessons](https://faydenai.com/learn/machine-learning)&nbsp;·&nbsp;[Code](https://github.com/FaydenAI/learn-machine-learning) |
 | Deep Learning | Build, train and debug a neural network in PyTorch | Coming&nbsp;soon |
 | NLP and Transformers | Follow a sentence through a transformer, and train a tiny one | Coming&nbsp;soon |
 | Large Language Models | Explain how LLMs are trained and why they behave as they do, and run one locally | Coming&nbsp;soon |
